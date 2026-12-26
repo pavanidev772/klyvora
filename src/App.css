@@ -709,3 +709,9 @@ a {
     grid-template-columns: 1fr;
   }
 }
+.klyvora-logo {
+  width: 170px;
+  height: 65px;
+  object-fit: contain;
+  display: block;
+}

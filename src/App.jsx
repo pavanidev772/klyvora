@@ -1,4 +1,4 @@
-
+import logo from "./assets/klyvora-logo.png";
 import './App.css'
 
 function App() {
@@ -6,7 +6,9 @@ function App() {
     <div className="website">
       {/* NAVBAR */}
       <nav className="navbar">
-        <a href="#" className="brand">KLYVORA<span>.</span></a>
+        <a href="#" className="brand">
+  <img src={logo} alt="KLYVORA" className="klyvora-logo" />
+</a>
 
         <div className="nav-links">
           <a href="#services">Services</a>
